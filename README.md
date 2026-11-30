@@ -44,6 +44,7 @@ The system also provides real-time time/date information and device status on an
 | TSOP1738 IR Receiver | IR signal reception |
 | IR Remote | Wireless device control |
 | 2 LEDs | Represent controlled devices |
+| Active Buzzer | Provides audio alerts and emergency notifications |
 | Power Supply | Circuit power |
 | Connecting Wires | Hardware interfacing |
 
