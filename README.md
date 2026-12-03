@@ -184,8 +184,7 @@ Refer to the respective folders for source code, circuit diagrams, simulation fi
 
 **Circuit Diagram:** 
 
-<img width="1536" height="550" alt="image" src="https://github.com/user-attachments/assets/acc97d48-53a7-418c-9580-86761f1c410c" />
-
+<img width="1600" height="572" alt="CIRCUIT DIAGRAM_0" src="https://github.com/user-attachments/assets/8c71719b-996e-402c-8603-ea0d13ad12c8" />
 
 
 **Simulation:** 
