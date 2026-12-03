@@ -174,8 +174,7 @@ Smart-Lab-Guardian/
 ├── Circuit_Diagrams/
 ├── Project_Images/
 ├── Simulation/
-├── Testing_Results/
-└── Documentation/
+└── Testing_Results/
 ```
 
 Refer to the respective folders for source code, circuit diagrams, simulation files, hardware photographs, and testing evidence.
