@@ -1,4 +1,3 @@
-# Smart Lab Guardian
 ### Embedded-Based Laboratory Security and Automation System
 
 **A Smart Laboratory Management System using LPC2148 ARM7 Microcontroller and Embedded C**
@@ -79,7 +78,8 @@ The system also provides real-time time/date information and device status on an
 
 The LPC2148 acts as the central processing unit, receiving inputs from the keypad, IR receiver, and external interrupts while controlling the LCD and connected devices.
 
- <img width="1417" height="478" alt="image" src="https://github.com/user-attachments/assets/2aa3667b-d9e2-453a-8c8a-816c85d9af4c" />
+
+<img width="1536" height="811" alt="BLOCK DIAGRAM_0" src="https://github.com/user-attachments/assets/b9936dc2-91e7-454a-a784-f5081403c62f" />
 
 
 
